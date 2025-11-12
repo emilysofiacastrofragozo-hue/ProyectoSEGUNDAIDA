@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segunda Vida | Reutiliza, Dona, Ayuda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">🌱 Segunda Vida</h1>
+      <ul class="nav-links">
+        <li><a data-section="inicio">Inicio</a></li>
+        <li><a data-section="mision">Misión y Visión</a></li>
+        <li><a data-section="impacto">Impacto</a></li>
+        <li><a data-section="equipo">Equipo</a></li>
+        <li><a data-section="contacto">Contacto</a></li>
+      </ul>
+      <button class="menu-toggle">☰</button>
+    </nav>
+  </header>
+
+  <!-- ====== INICIO ====== -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h2>Dale una <span>Segunda Vida</span> a tus cosas</h2>
+      <p>Transforma lo que ya no usas en oportunidades para otros.  
+      Dona, intercambia y ayuda a cuidar nuestro planeta.</p>
+      <a class="btn" data-section="como-funciona">Conoce Más</a>
+    </div>
+  </section>
+  
+  
+  <!-- ====== ¿Como funciona? ====== -->
+  <section id="como-funciona" class="info-section">
+  <h2 class="section-title">Conoce Más</h2>
+    
+  <div class="galeria-container">
+    <!-- Galería -->
+    <div class="galeria">
+      <h3>Posibles puntos de encuentro</h3>
+      <!-- Imagen principal -->
+      <img id="galeria" 
+           src="https://th.bing.com/th/id/R.776ac9fa2522216b06a5af043928e6d4?rik=KRwud0MmNSA7YQ&riu=http%3a%2f%2fwww.politecnicagdl.com%2fimg%2fINGRESO.jpeg&ehk=Jpl9Z8McbRRDGW3NqeEplymU1p%2b7U06Jbmf8%2f3WgM1w%3d&risl=&pid=ImgRaw&r=0" 
+           alt="Galería Segunda Vida">
+
+      <!-- Miniaturas -->
+      <nav>
+        <ul>
+          <li>
+            <a onclick="cargarfoto('https://www.ntrguadalajara.com/evidimg/2017-08-08_07-08-53___7885.jpg')">
+              <img src="https://www.ntrguadalajara.com/evidimg/2017-08-08_07-08-53___7885.jpg" alt="Donaciones">
+            </a>
+          </li>
+
+          <li>
+            <a onclick="cargarfoto('https://th.bing.com/th/id/R.e6f707b07b24e36652bee422f1639c5b?rik=YsnmmvssPSeidw&riu=http%3a%2f%2fwww.mexicanisimo.com.mx%2fwp-content%2fuploads%2f2015%2f02%2fCORTES%c3%8dA-BIBLIOTECA-JUAN-JOS%c3%89-ARREOLA_1-711x475.jpg&ehk=H8s0euCNJT9DB2oqcdvRWLAc85CW3pxQ%2fplmixsfO%2fY%3d&risl=&pid=ImgRaw&r=0')">
+              <img src="https://th.bing.com/th/id/R.e6f707b07b24e36652bee422f1639c5b?rik=YsnmmvssPSeidw&riu=http%3a%2f%2fwww.mexicanisimo.com.mx%2fwp-content%2fuploads%2f2015%2f02%2fCORTES%c3%8dA-BIBLIOTECA-JUAN-JOS%c3%89-ARREOLA_1-711x475.jpg&ehk=H8s0euCNJT9DB2oqcdvRWLAc85CW3pxQ%2fplmixsfO%2fY%3d&risl=&pid=ImgRaw&r=0" alt="Biblioteca Juan José Arreola">
+            </a>
+          </li>
+
+          <li>
+            <a onclick="cargarfoto('https://mexicoplaza.com.mx/wp-content/uploads/2024/05/Parque-Revolucion-Parque-Rojo.jpg')">
+              <img src="https://mexicoplaza.com.mx/wp-content/uploads/2024/05/Parque-Revolucion-Parque-Rojo.jpg" alt="Parque Revolución">
+            </a>
+          </li>
+
+          <li>
+            <a onclick="cargarfoto('https://www.ntrguadalajara.com/evidimg/2019-04-27_09-04-36___4562.jpg')">
+              <img src="https://www.ntrguadalajara.com/evidimg/2019-04-27_09-04-36___4562.jpg" alt="Reciclaje comunitario">
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Cuadro de texto -->
+    <div class="normas">
+      <h3>Normas y Reglas del Emprendimiento</h3>
+      <ul>
+        <li>Las donaciones deben estar en buen estado, limpias y funcionales.</li>
+        <li>No se permite la venta de productos, solo intercambios.</li>
+        <li>Las entregas deben realizarse en lugares seguros y públicos.</li>
+        <li>Promovemos el respeto, la empatía y la colaboración entre usuarios.</li>
+        <li>Todo usuario debe verificar que sus datos de contacto sean reales.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ====== MISION ====== -->
+  <section id="mision" class="info-section">
+    <h2 class="section-title">Misión y Visión</h2>
+
+    <div class="info-container">
+      <div class="info-block">
+        <h3 class="subtitle">Nuestra Misión</h3>
+        <p>
+          En <strong>Segunda Vida</strong>, creemos en el poder de la tecnología como herramienta para generar un cambio real.  
+          Nuestra misión es crear una plataforma digital que conecte a personas que desean donar o intercambiar ropa y artículos en buen estado con quienes más los necesitan.  
+          Promovemos una cultura de solidaridad, consumo responsable y respeto por el medio ambiente.  
+          Queremos que cada objeto tenga la oportunidad de seguir ayudando, disminuyendo el desperdicio y fomentando una economía circular que beneficie a toda la comunidad.
+        </p>
+      </div>
+
+      <div class="info-block">
+        <h3 class="subtitle">Nuestra Visión</h3>
+        <p>
+          Soñamos con construir una comunidad más consciente, colaborativa y sustentable, donde compartir sea un hábito cotidiano.  
+          Aspiramos a que <strong>Segunda Vida</strong> se consolide como un punto de encuentro para quienes buscan ayudar, reducir su impacto ambiental y generar cambios significativos desde lo local.  
+          Visualizamos un futuro donde cada persona entienda que los pequeños gestos pueden transformar el entorno social, económico y ecológico de nuestras ciudades.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== IMPACTO ====== -->
+  <section id="impacto" class="impacto">
+    <h2 class="section-title">Impacto del Proyecto</h2>
+    <div class="impact-grid">
+      <div class="impact-card">
+        <h3>Ambiental</h3>
+        <p>Reducimos los desechos textiles y promovemos la reutilización de objetos, disminuyendo la huella ecológica del consumo.</p>
+      </div>
+      <div class="impact-card">
+        <h3>Social</h3>
+        <p>Conectamos a personas que desean donar con quienes más lo necesitan, fomentando la solidaridad y el apoyo mutuo.</p>
+      </div>
+      <div class="impact-card">
+        <h3>Económico</h3>
+        <p>Ayudamos a familias a obtener bienes necesarios sin gastar, impulsando la economía circular y la inclusión.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== EQUIPO ====== -->
+<section id="equipo" class="equipo">
+  <h2 class="section-title">Nuestro Equipo</h2>
+  <div class="team-grid">
+    <div class="team-card">
+      <h3>Emily Sofía Castro Fragoso</h3>
+      <p>Líder del proyecto y responsable del desarrollo web.</p>
+    </div>
+
+    <div class="team-card">
+      <h3>Ángel Leonel Escandón Gutiérrez</h3>
+      <p>Coordinador técnico y diseño del prototipo.</p>
+    </div>
+
+    <div class="team-card">
+      <h3>Gabriela Jazmín Rodríguez López</h3>
+      <p>Encargada de difusión y redes sociales.</p>
+    </div>
+
+    <div class="team-card">
+      <h3>Ángel Leonel Quiroz González</h3>
+      <p>Encargado de logística y alianzas comunitarias.</p>
+    </div>
+
+    <div class="team-card">
+      <h3>Ivet Esmeralda Tovar Ramírez</h3>
+      <p>Gestora de comunicación y apoyo social.</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ====== CONTACTO ====== -->
+  <section id="contacto">
+    <h2 class="section-title">📬 Contáctanos</h2>
+    <p style="text-align:center">📧 <a href="mailto:emilysofia.castrofragozo@gmail.com">emilysofia.castrofragozo@gmail.com</a></p> 
+    <p style="text-align:center">📍 Guadalajara, Jalisco</p>
+    <p style="text-align:center">📞 +52 33 2586 1122</p>
+    <p style="text-align:center">&copy; 2025 Segunda Vida - Promoviendo el cambio con cada donación.</p>
+  </section>
+
+  <footer>
+    <p>🌱 Segunda Vida</p>
+  </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
